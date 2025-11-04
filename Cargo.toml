@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2025 Lord Valen
+#
+# SPDX-License-Identifier: CC0-1.0
+
+[package]
+name = "nixpkgs-registry"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+aws-config = "1.8.10"
+aws-sdk-s3 = "1.109.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+tokio = { version = "1.48.0", features = ["full"] }

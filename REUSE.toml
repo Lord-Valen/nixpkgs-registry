@@ -8,7 +8,8 @@ SPDX-License-Identifier = "MIT"
 [[annotations]]
 path = [
     "flake.lock",
-    ".editorconfig"
+    ".editorconfig",
+    "Cargo.lock"
 ]
 SPDX-FileCopyrightText = "2025 Lord Valen"
 SPDX-License-Identifier = "CC0-1.0"
