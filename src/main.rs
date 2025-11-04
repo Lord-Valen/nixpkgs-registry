@@ -79,7 +79,9 @@ async fn main() -> Result<(), Error> {
 
     let registry = Registry { entries };
     let json = serde_json::to_string_pretty(&registry)?;
-    println!("{}", json);
 
-    Ok(())
+    let registry_file: String =
+        std::env::var("REGISTRY_FILE").unwrap_or("modules/registry/registry.json".to_string());
+
+    std::fs::write(&registry_file, json).context("Failed to write registry file")
 }
