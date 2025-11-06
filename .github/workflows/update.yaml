@@ -1,0 +1,37 @@
+# SPDX-FileCopyrightText: 2025 Lord Valen
+#
+# SPDX-License-Identifier: CC0-1.0
+
+name: Update Registry
+on:
+  schedule:
+    - cron: '0 0 1 6,12 *'  # Runs on the first day of the months following NixOS release months
+  workflow_dispatch:   # Allows manual triggering
+
+jobs:
+  update-registry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure Rust cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/bin/
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            ~/.cargo/git/db/
+            target/
+    key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+
+      - name: Update registry.json
+        run: cargo run --release
+
+      - name: Commit changes
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@github.com"
+          git commit -m "Update registry.json" modules/registry/registry.json || echo "No changes to commit"
+          git push
