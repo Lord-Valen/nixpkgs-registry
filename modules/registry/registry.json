@@ -1,56 +1,152 @@
 {
+  "nixos-13.10": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-13.10/nixexprs.tar.xz"
+    }
+  },
+  "nixos-14.04": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-14.04/nixexprs.tar.xz"
+    }
+  },
+  "nixos-14.04-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-14.04-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-14.12": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-14.12/nixexprs.tar.xz"
+    }
+  },
+  "nixos-14.12-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-14.12-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-15.09": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-15.09/nixexprs.tar.xz"
+    }
+  },
+  "nixos-15.09-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-15.09-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-16.03": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-16.03/nixexprs.tar.xz"
+    }
+  },
+  "nixos-16.03-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-16.03-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-16.09": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-16.09/nixexprs.tar.xz"
+    }
+  },
+  "nixos-16.09-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-16.09-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-17.03": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-17.03/nixexprs.tar.xz"
+    }
+  },
+  "nixos-17.03-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-17.03-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-17.09": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-17.09/nixexprs.tar.xz"
+    }
+  },
+  "nixos-17.09-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-17.09-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-18.03": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-18.03/nixexprs.tar.xz"
+    }
+  },
+  "nixos-18.03-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-18.03-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-18.09": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-18.09/nixexprs.tar.xz"
+    }
+  },
   "nixos-18.09-small": {
     "to": {
-      "url": "https://channels.nixos.org/nixos-18.09-small/nixexprs.tar.xz",
-      "type": "tarball"
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-18.09-small/nixexprs.tar.xz"
     }
   },
-  "nixos-22.11-small": {
+  "nixos-19.03": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-22.11-small/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-19.03/nixexprs.tar.xz"
     }
   },
-  "nixpkgs-24.11-darwin": {
+  "nixos-19.03-small": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-24.11-darwin/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-19.03-small/nixexprs.tar.xz"
     }
   },
-  "nixos-21.11-aarch64": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-21.11-aarch64/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-21.05-darwin": {
+  "nixos-19.09": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-21.05-darwin/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-19.09/nixexprs.tar.xz"
     }
   },
-  "nixos-21.05-aarch64": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-21.05-aarch64/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-24.05-small": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-24.05-small/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-20.03-darwin": {
-    "to": {
-      "url": "https://channels.nixos.org/nixpkgs-20.03-darwin/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-18.09-darwin": {
+  "nixos-19.09-small": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-18.09-darwin/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-19.09-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-20.03": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-20.03/nixexprs.tar.xz"
+    }
+  },
+  "nixos-20.03-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-20.03-small/nixexprs.tar.xz"
     }
   },
   "nixos-20.09": {
@@ -65,250 +161,22 @@
       "url": "https://channels.nixos.org/nixos-20.09-aarch64/nixexprs.tar.xz"
     }
   },
-  "nixos-25.05-small": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-25.05-small/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-23.11": {
+  "nixos-20.09-small": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-23.11/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-17.09-darwin": {
-    "to": {
-      "url": "https://channels.nixos.org/nixpkgs-17.09-darwin/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-18.03-darwin": {
-    "to": {
-      "url": "https://channels.nixos.org/nixpkgs-18.03-darwin/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-unstable": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-22.05-aarch64": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-22.05-aarch64/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-22.11-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-22.11-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-15.09": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-15.09/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-20.09-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-20.09-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-17.03": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-17.03/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-25.05-darwin": {
-    "to": {
-      "url": "https://channels.nixos.org/nixpkgs-25.05-darwin/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-18.03": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-18.03/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-17.03-small": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-17.03-small/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-21.11-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-21.11-small/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-21.11-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-21.11-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-14.04-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-14.04-small/nixexprs.tar.xz"
-    }
-  },
-  "nixos-16.03": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-16.03/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-20.03": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-20.03/nixexprs.tar.xz"
-    }
-  },
-  "nixos-17.09": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-17.09/nixexprs.tar.xz"
-    }
-  },
-  "nixos-23.11-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-23.11-small/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-19.03-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-19.03-darwin/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-20.09-small/nixexprs.tar.xz"
     }
   },
   "nixos-21.05": {
     "to": {
-      "url": "https://channels.nixos.org/nixos-21.05/nixexprs.tar.xz",
-      "type": "tarball"
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-21.05/nixexprs.tar.xz"
     }
   },
-  "nixos-14.12": {
+  "nixos-21.05-aarch64": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-14.12/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-23.11-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-23.11-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-unstable": {
-    "to": {
-      "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-16.09": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-16.09/nixexprs.tar.xz"
-    }
-  },
-  "nixos-14.04": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-14.04/nixexprs.tar.xz"
-    }
-  },
-  "nixos-19.03-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-19.03-small/nixexprs.tar.xz"
-    }
-  },
-  "nixos-22.05": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-22.05/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-24.11": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-24.11/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixpkgs-22.05-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-22.05-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-16.03-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-16.03-small/nixexprs.tar.xz"
-    }
-  },
-  "nixos-19.09": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-19.09/nixexprs.tar.xz"
-    }
-  },
-  "nixos-18.09": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-18.09/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-19.03": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-19.03/nixexprs.tar.xz"
-    }
-  },
-  "nixos-22.11": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-22.11/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-19.09-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-19.09-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-25.05": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-25.05/nixexprs.tar.xz"
-    }
-  },
-  "nixos-24.11-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-24.11-small/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-24.05-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-24.05-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-23.05": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-23.05/nixexprs.tar.xz",
-      "type": "tarball"
+      "url": "https://channels.nixos.org/nixos-21.05-aarch64/nixexprs.tar.xz"
     }
   },
   "nixos-21.05-small": {
@@ -317,70 +185,58 @@
       "url": "https://channels.nixos.org/nixos-21.05-small/nixexprs.tar.xz"
     }
   },
+  "nixos-21.11": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-21.11/nixexprs.tar.xz"
+    }
+  },
+  "nixos-21.11-aarch64": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-21.11-aarch64/nixexprs.tar.xz"
+    }
+  },
+  "nixos-21.11-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-21.11-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-22.05": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-22.05/nixexprs.tar.xz"
+    }
+  },
+  "nixos-22.05-aarch64": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-22.05-aarch64/nixexprs.tar.xz"
+    }
+  },
   "nixos-22.05-small": {
     "to": {
       "type": "tarball",
       "url": "https://channels.nixos.org/nixos-22.05-small/nixexprs.tar.xz"
     }
   },
-  "nixos-unstable-small": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-24.05": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-24.05/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-13.10": {
+  "nixos-22.11": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-13.10/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-22.11/nixexprs.tar.xz"
     }
   },
-  "nixos-15.09-small": {
-    "to": {
-      "url": "https://channels.nixos.org/nixos-15.09-small/nixexprs.tar.xz",
-      "type": "tarball"
-    }
-  },
-  "nixos-16.09-small": {
+  "nixos-22.11-small": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-16.09-small/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-22.11-small/nixexprs.tar.xz"
     }
   },
-  "nixos-18.03-small": {
+  "nixos-23.05": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-18.03-small/nixexprs.tar.xz"
-    }
-  },
-  "nixos-19.09-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-19.09-small/nixexprs.tar.xz"
-    }
-  },
-  "nixpkgs-23.05-darwin": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixpkgs-23.05-darwin/nixexprs.tar.xz"
-    }
-  },
-  "nixos-17.09-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-17.09-small/nixexprs.tar.xz"
-    }
-  },
-  "nixos-14.12-small": {
-    "to": {
-      "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-14.12-small/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-23.05/nixexprs.tar.xz"
     }
   },
   "nixos-23.05-small": {
@@ -389,22 +245,166 @@
       "url": "https://channels.nixos.org/nixos-23.05-small/nixexprs.tar.xz"
     }
   },
-  "nixos-21.11": {
+  "nixos-23.11": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-21.11/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-23.11/nixexprs.tar.xz"
     }
   },
-  "nixos-20.09-small": {
+  "nixos-23.11-small": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-20.09-small/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-23.11-small/nixexprs.tar.xz"
     }
   },
-  "nixos-20.03-small": {
+  "nixos-24.05": {
     "to": {
       "type": "tarball",
-      "url": "https://channels.nixos.org/nixos-20.03-small/nixexprs.tar.xz"
+      "url": "https://channels.nixos.org/nixos-24.05/nixexprs.tar.xz"
+    }
+  },
+  "nixos-24.05-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-24.05-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-24.11": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-24.11/nixexprs.tar.xz"
+    }
+  },
+  "nixos-24.11-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-24.11-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-25.05": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-25.05/nixexprs.tar.xz"
+    }
+  },
+  "nixos-25.05-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-25.05-small/nixexprs.tar.xz"
+    }
+  },
+  "nixos-unstable": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+    }
+  },
+  "nixos-unstable-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-17.09-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-17.09-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-18.03-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-18.03-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-18.09-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-18.09-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-19.03-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-19.03-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-19.09-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-19.09-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-20.03-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-20.03-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-20.09-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-20.09-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-21.05-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-21.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-21.11-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-21.11-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-22.05-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-22.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-22.11-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-22.11-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-23.05-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-23.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-23.11-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-23.11-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-24.05-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-24.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-24.11-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-24.11-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-25.05-darwin": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-25.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-unstable": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
     }
   }
 }

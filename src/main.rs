@@ -6,7 +6,7 @@ use anyhow::{Context, Error, Result, bail};
 use aws_config::{BehaviorVersion, meta::region::RegionProviderChain};
 use aws_sdk_s3 as s3;
 use serde::Serialize;
-use std::collections::HashMap;
+use std::collections::BTreeMap;
 
 #[derive(Serialize)]
 struct Registry {
@@ -14,11 +14,11 @@ struct Registry {
     entries: RegistryEntries,
 }
 
-type RegistryEntries = HashMap<String, RegistryEntryData>;
+type RegistryEntries = BTreeMap<String, RegistryEntryData>;
 
 #[derive(Serialize)]
 struct RegistryEntryData {
-    to: HashMap<String, String>,
+    to: BTreeMap<String, String>,
 }
 
 #[tokio::main]
@@ -65,9 +65,9 @@ async fn main() -> Result<(), Error> {
         bail!("No channels found in S3 bucket");
     };
 
-    let mut entries = HashMap::new();
+    let mut entries = BTreeMap::new();
     for channel in channels {
-        let mut to = HashMap::new();
+        let mut to = BTreeMap::new();
         to.insert("type".to_string(), "tarball".to_string());
         to.insert(
             "url".to_string(),
