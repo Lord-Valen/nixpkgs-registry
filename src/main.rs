@@ -74,7 +74,10 @@ async fn main() -> Result<(), Error> {
             format!("https://channels.nixos.org/{}/nixexprs.tar.xz", channel),
         );
 
-        entries.insert(channel.to_string(), RegistryEntryData { to });
+        entries.insert(
+            channel.replace(".", "_").to_string(),
+            RegistryEntryData { to },
+        );
     }
 
     let registry = Registry { entries };
