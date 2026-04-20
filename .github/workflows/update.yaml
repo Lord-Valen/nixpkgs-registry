@@ -33,5 +33,5 @@ jobs:
         run: |
           git config --global user.name "github-actions"
           git config --global user.email "github-actions@github.com"
-          git commit -m "Update registry.json" modules/registry/registry.json || echo "No changes to commit"
+          git commit -m "Update registry.json" nix/registry.json || echo "No changes to commit"
           git push

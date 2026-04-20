@@ -1,41 +1,46 @@
-# DO-NOT-EDIT. This file was auto-generated using github:vic/flake-file.
-# Use `nix run .#write-flake` to regenerate it.
+# SPDX-FileCopyrightText: 2026 Lord-Valen
+#
+# SPDX-License-Identifier: MIT-0
+
 {
   description = "A NixOS Registry for Nixpkgs Channels";
 
-  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
+  outputs =
+    inputs:
+    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+      imports = [
+        inputs.flake-parts.flakeModules.partitions
+        ./nix/flake-module.nix
+      ];
+
+      systems = [
+        "x86_64-linux"
+        "aarch64-linux"
+        "aarch64-darwin"
+      ];
+
+      partitions.dev = {
+        extraInputsFlake = ./nix/dev;
+        module = ./nix/dev/flake-module.nix;
+      };
+      partitionedAttrs = {
+        checks = "dev";
+        devShells = "dev";
+        packages = "dev";
+        apps = "dev";
+      };
+
+      flake =
+        let
+          nixosModules.default = import ./nix/module.nix;
+        in
+        {
+          inherit nixosModules;
+          nixosModule = nixosModules.default;
+        };
+    };
 
   inputs = {
-    allfollow = {
-      url = "github:spikespaz/allfollow";
-    };
-    devshell = {
-      url = "github:numtide/devshell";
-    };
-    files = {
-      url = "github:mightyiam/files";
-    };
-    flake-file = {
-      url = "github:vic/flake-file";
-    };
-    flake-parts = {
-      url = "github:hercules-ci/flake-parts";
-    };
-    import-tree = {
-      url = "github:vic/import-tree";
-    };
-    nixpkgs = {
-      url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
-    };
-    nixpkgs-lib = {
-      follows = "nixpkgs";
-    };
-    systems = {
-      url = "github:nix-systems/default";
-    };
-    treefmt-nix = {
-      url = "github:numtide/treefmt-nix";
-    };
+    flake-parts.url = "github:hercules-ci/flake-parts";
   };
-
 }
