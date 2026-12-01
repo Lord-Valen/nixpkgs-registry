@@ -317,6 +317,18 @@
       "url": "https://channels.nixos.org/nixos-26.05-small/nixexprs.tar.xz"
     }
   },
+  "nixos-26_11": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.xz"
+    }
+  },
+  "nixos-26_11-small": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixos-26.11-small/nixexprs.tar.xz"
+    }
+  },
   "nixos-unstable": {
     "to": {
       "type": "tarball",
@@ -435,6 +447,12 @@
     "to": {
       "type": "tarball",
       "url": "https://channels.nixos.org/nixpkgs-26.05-darwin/nixexprs.tar.xz"
+    }
+  },
+  "nixpkgs-26_11": {
+    "to": {
+      "type": "tarball",
+      "url": "https://channels.nixos.org/nixpkgs-26.11/nixexprs.tar.xz"
     }
   },
   "nixpkgs-unstable": {
